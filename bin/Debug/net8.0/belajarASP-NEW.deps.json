@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "belajarASP-NEW/1.0.0": {
+        "runtime": {
+          "belajarASP-NEW.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "belajarASP-NEW/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
